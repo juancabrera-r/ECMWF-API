@@ -1,0 +1,12 @@
+[workspace]
+authors = ["juanmanuel.cabrera <juanmanuel.cabrera@telespazio.com>"]
+channels = ["conda-forge"]
+name = "ECMWF-API"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.13.*"
+colorama = ">=0.4.6,<0.5"
